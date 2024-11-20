@@ -1,0 +1,9 @@
+[submodule "platform/prebuilts/go/linux-x86"]
+	branch = master
+	shallow = true
+	path = prebuilts/go/linux-x86
+	url = ../../platform/prebuilts/go/linux-x86
+[submodule "tools/fetch_artifact"]
+	branch = master
+	path = fetch_artifact
+	url = ../fetch_artifact
